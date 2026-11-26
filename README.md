@@ -91,6 +91,12 @@ The Power BI dashboard contains eight analytical pages.
 
 ![Reviews](screenshots/Reviews.png)
 
+## 📊 Power BI Dashboard
+
+The interactive Power BI dashboard contains 8 analytical pages covering sales, customers, orders, products, sellers, payments, and reviews.
+
+📥 [View / Download Power BI Dashboard](https://drive.google.com/file/d/1dh6h7r87wYv5x21AtxVIffTkZkIXYNev/view?usp=drive_link)
+
 ## 📊 Key Performance Indicators (KPIs)
 
 The project includes the following business metrics:
